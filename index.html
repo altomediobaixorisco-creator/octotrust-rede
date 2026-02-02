@@ -1,0 +1,202 @@
+index.html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OctoTrust – Ganhos em Rede Web3</title>
+
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0b0f1a;
+      color: #ffffff;
+    }
+    header {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      padding: 70px 20px 60px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 44px;
+      margin-bottom: 15px;
+    }
+    header p {
+      font-size: 18px;
+      max-width: 900px;
+      margin: 0 auto 35px;
+      line-height: 1.6;
+    }
+    .btn {
+      display: inline-block;
+      padding: 16px 34px;
+      background: #00e0ff;
+      color: #000;
+      font-weight: bold;
+      border-radius: 10px;
+      text-decoration: none;
+      margin: 10px;
+    }
+    section {
+      padding: 65px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    h2 {
+      color: #00e0ff;
+      margin-bottom: 25px;
+      text-align: center;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+    .card {
+      background: #121826;
+      padding: 28px;
+      border-radius: 14px;
+      box-shadow: 0 0 25px rgba(0, 224, 255, 0.12);
+    }
+    iframe {
+      width: 100%;
+      height: 340px;
+      border-radius: 12px;
+      border: none;
+    }
+    ul { padding-left: 18px; }
+    li { margin-bottom: 10px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 15px;
+    }
+    th, td {
+      border: 1px solid #1e2a3a;
+      padding: 10px;
+    }
+    th { background: #0f1629; }
+    footer {
+      background: #05070d;
+      padding: 40px 20px;
+      text-align: center;
+      font-size: 14px;
+      color: #aaa;
+    }
+    .lang {
+      position: fixed;
+      top: 15px;
+      right: 15px;
+      z-index: 999;
+    }
+    .lang button {
+      margin-left: 5px;
+      padding: 6px 10px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+  </style>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('[data-lang]').forEach(el => {
+        el.style.display = el.getAttribute('data-lang') === lang ? 'block' : 'none';
+      });
+    }
+  </script>
+</head>
+<body onload="setLang('pt')">
+
+<div class="lang">
+  <button onclick="setLang('pt')">PT</button>
+  <button onclick="setLang('en')">EN</button>
+  <button onclick="setLang('es')">ES</button>
+</div>
+
+<header>
+  <div data-lang="pt">
+    <h1>Construa Ganhos em Rede com a OctoTrust</h1>
+    <p>Uma infraestrutura Web3 que combina contratos inteligentes, liquidez real e um poderoso sistema de ganhos em equipe. Ideal para investidores que desejam escalar resultados através de rede.</p>
+  </div>
+  <div data-lang="en">
+    <h1>Build Network Earnings with OctoTrust</h1>
+    <p>A Web3 infrastructure that combines smart contracts, real liquidity and a powerful team earnings system. Designed for investors who want to scale results through networking.</p>
+  </div>
+  <div data-lang="es">
+    <h1>Construye Ingresos en Red con OctoTrust</h1>
+    <p>Una infraestructura Web3 que combina contratos inteligentes, liquidez real y un potente sistema de ganancias en equipo. Ideal para inversores que desean escalar resultados mediante red.</p>
+  </div>
+
+  <a class="btn" href="https://www.octotrust.io/invite/0x2B09f00E2E78D4a93D2C7217D99d32dF15a0A946" target="_blank">CRIAR CONTA AGORA</a>
+  <a class="btn" href="https://t.me/+2jOLf6i7nwZjYTlh" target="_blank">ENTRAR NO TELEGRAM</a>
+</header>
+
+<section>
+  <h2>Como o Sistema Gera Lucro</h2>
+  <div class="grid">
+    <div class="card">
+      <iframe src="https://www.youtube.com/embed/P02yrIwym-o" allowfullscreen></iframe>
+    </div>
+    <div class="card">
+      <ul>
+        <li>Capital alocado automaticamente em pools de liquidez</li>
+        <li>Contratos inteligentes operando 24/7</li>
+        <li>Lucros extraídos apenas das taxas geradas</li>
+        <li>Capital preservado, lucros distribuídos</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Ganhos em Rede (Afiliados)</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Bônus Diretos</h3>
+      <ul>
+        <li>1º nível: 10%</li>
+        <li>2º nível: 2%</li>
+        <li>3º nível: 1%</li>
+      </ul>
+      <p>Ativado para planos a partir de US$ 50.</p>
+    </div>
+    <div class="card">
+      <h3>Residual Infinito</h3>
+      <p>Ganhe diariamente uma porcentagem do lucro gerado por toda a sua equipe, sem limite de profundidade, enquanto os contratos estiverem ativos.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Resumo do Projeto</h2>
+  <div class="card">
+    <table>
+      <tr><th>Blockchain</th><td>BNB Smart Chain (BEP-20)</td></tr>
+      <tr><th>Rendimento Diário</th><td>0,40% até 3,33%</td></tr>
+      <tr><th>Entrada</th><td>US$ 5 até US$ 20.000</td></tr>
+      <tr><th>Moeda</th><td>USDT</td></tr>
+      <tr><th>Saques</th><td>Todos os dias</td></tr>
+      <tr><th>Limite de Ganho</th><td>Até 200% (dobro do capital)</td></tr>
+    </table>
+  </div>
+</section>
+
+<section>
+  <h2>Material de Apoio</h2>
+  <div class="card" style="text-align:center;">
+    <p>Acesse o PDF oficial com planos, regras e exemplos práticos:</p>
+    <a class="btn" href="https://drive.google.com/drive/folders/1mtdmi8wmaCRemAc6lrziIxWNlfHh7kX1?usp=drive_link" target="_blank">BAIXAR MATERIAL</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 OctoTrust – Página informativa independente.</p>
+  <p>Ganhos variam conforme estratégia e envolvimento em rede.</p>
+</footer>
+
+</body>
+</html>
